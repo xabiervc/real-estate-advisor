@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const t = await getTranslations({ locale, namespace: 'meta' });
   return {
     metadataBase: new URL(siteUrl),
-    title: { default: t('title'), template: `%s | Real State Advisor` },
+    title: { default: t('title'), template: `%s | Real Estate Advisor` },
     description: t('description'),
     alternates: {
       canonical: `/${locale}`,
@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'RealEstateAgent',
-  name: 'Real State Advisor',
+  name: 'Real Estate Advisor',
   areaServed: 'Madrid, Spain',
   availableLanguage: ['Spanish', 'English', 'Russian'],
   url: siteUrl
