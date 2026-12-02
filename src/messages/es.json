@@ -1,10 +1,3 @@
 {
-  "meta": { "title": "Asesor inmobiliario y personal shopper en Madrid", "description": "Representación independiente del comprador en Madrid para clientes de Estados Unidos, México, Colombia, Suiza y Países Bajos. Búsqueda, negociación, coordinación legal e instalación, en español, inglés y ruso." },
-  "home": {
-    "eyebrow": "Madrid · Representación del comprador",
-    "title": "Tu representante independiente en Madrid.",
-    "subtitle": "Ayudamos a compradores de Estados Unidos, México, Colombia, Suiza y Países Bajos a comprar propiedad en Madrid, en español, inglés y ruso.",
-    "marketsTitle": "Trabajamos con clientes de",
-    "markets": ["Estados Unidos", "México", "Colombia", "Suiza", "Países Bajos"]
-  }
+  "footer": { "rights": "© Real Estate Advisor. Lorem ipsum dolor sit amet." }
 }

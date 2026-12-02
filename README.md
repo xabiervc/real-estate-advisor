@@ -1,4 +1,4 @@
-# Real State Advisor
+# Real Estate Advisor
 
 Premium real-estate buyer representation for international clients in Madrid.
 

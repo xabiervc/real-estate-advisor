@@ -9,7 +9,7 @@ export default function Footer() {
     <footer className="mt-24 border-t border-white/10">
       <div className="mx-auto grid max-w-6xl gap-10 px-6 py-14 md:grid-cols-3">
         <div>
-          <p className="font-serif text-xl">Real State <span className="text-gold">Advisor</span></p>
+          <p className="font-serif text-xl">Real Estate <span className="text-gold">Advisor</span></p>
           <p className="mt-3 text-sm text-neutral-400">{t('tagline')}</p>
         </div>
         <div className="text-sm">

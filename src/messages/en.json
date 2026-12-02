@@ -1,10 +1,3 @@
 {
-  "meta": { "title": "Real estate advisor & personal shopper in Madrid", "description": "Independent buyer-side representation in Madrid for clients from the United States, Mexico, Colombia, Switzerland and the Netherlands. Search, negotiation, legal coordination and settling-in, in English, Spanish and Russian." },
-  "home": {
-    "eyebrow": "Madrid · Buyer representation",
-    "title": "Your independent representative in Madrid.",
-    "subtitle": "We help buyers from the United States, Mexico, Colombia, Switzerland and the Netherlands purchase property in Madrid, in English, Spanish and Russian.",
-    "marketsTitle": "We work with clients from",
-    "markets": ["United States", "Mexico", "Colombia", "Switzerland", "Netherlands"]
-  }
+  "footer": { "rights": "© Real Estate Advisor. Lorem ipsum dolor sit amet." }
 }

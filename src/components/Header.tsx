@@ -11,7 +11,7 @@ export default function Header() {
     <header className="sticky top-0 z-50 border-b border-white/10 bg-ink/70 backdrop-blur-xl">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
         <Link href={`/${locale}`} className="font-serif text-xl tracking-wide">
-          Real State <span className="text-gold">Advisor</span>
+          Real Estate <span className="text-gold">Advisor</span>
         </Link>
         <nav className="hidden gap-8 text-sm text-neutral-300 md:flex" aria-label="Main">
           {links.map((k) => (
