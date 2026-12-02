@@ -1,2 +1,36 @@
-# real-state-advisor
-Madrid real estate advisor &amp; personal shopper website (ES/EN/RU) - Next.js, secure by default
+# Real State Advisor
+
+Premium bilingual/trilingual real-estate buyer representation for international clients in Madrid.
+
+## Stack
+
+- Next.js 15 (App Router, TypeScript)
+- Tailwind CSS
+- next-intl (ES / EN / RU)
+- Zod validation
+- Honeypot + rate-limit ready contact form
+- Security headers (CSP-ready)
+- GitHub Actions CI
+
+## Getting started
+
+```bash
+npm install
+cp .env.example .env.local
+npm run dev
+```
+
+## Structure
+
+- `src/app/[locale]` — localized routes
+- `src/messages` — ES / EN / RU copy
+- `src/components` — UI components
+- `src/lib` — validation, security helpers
+
+## Security
+
+- Strict security headers
+- No secrets in the repo
+- Server-side form validation
+- Honeypot anti-spam
+- Ready for Turnstile / reCAPTCHA integration
