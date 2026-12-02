@@ -5,8 +5,13 @@ export default {
   theme: {
     extend: {
       colors: {
-        ink: '#0B0B0C',
-        gold: '#D4A24C'
+        ink: '#1A1A1A',
+        cream: '#F5F1EA',
+        gold: '#C9A227'
+      },
+      fontFamily: {
+        serif: ['Cormorant Garamond', 'ui-serif', 'Georgia', 'serif'],
+        sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif']
       }
     }
   },
