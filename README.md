@@ -1,6 +1,10 @@
 # Real State Advisor
 
-Premium bilingual/trilingual real-estate buyer representation for international clients in Madrid.
+Premium real-estate buyer representation for international clients in Madrid.
+
+Production domain: https://madridrealestateadvisor.com
+
+Primary markets: United States, Mexico, Colombia, Switzerland, Netherlands.
 
 ## Stack
 
@@ -8,7 +12,7 @@ Premium bilingual/trilingual real-estate buyer representation for international 
 - Tailwind CSS
 - next-intl (ES / EN / RU)
 - Zod validation
-- Honeypot + rate-limit ready contact form
+- Honeypot + rate-limit contact form
 - Security headers (CSP-ready)
 - GitHub Actions CI
 

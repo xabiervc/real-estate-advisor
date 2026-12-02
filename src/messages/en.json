@@ -1,104 +1,10 @@
 {
-  "meta": { "title": "Real estate advisor & personal shopper in Madrid", "description": "Independent buyer-side representation in Madrid for international clients. Search, negotiation, legal coordination and settling-in, in English, Spanish and Russian." },
-  "nav": { "services": "Services", "process": "Process", "areas": "Areas", "team": "Team", "faq": "FAQ", "contact": "Contact" },
-  "footer": { "tagline": "Independent buyer representation in Madrid.", "explore": "Explore", "legalTitle": "Legal", "legal": "Legal notice", "privacy": "Privacy policy", "cookies": "Cookie policy", "rights": "© Real State Advisor. Lorem ipsum dolor sit amet." },
+  "meta": { "title": "Real estate advisor & personal shopper in Madrid", "description": "Independent buyer-side representation in Madrid for clients from the United States, Mexico, Colombia, Switzerland and the Netherlands. Search, negotiation, legal coordination and settling-in, in English, Spanish and Russian." },
   "home": {
     "eyebrow": "Madrid · Buyer representation",
     "title": "Your independent representative in Madrid.",
-    "subtitle": "We search, negotiate and protect your interests when you buy property in Madrid, in English, Spanish and Russian.",
-    "cta": "Book a consultation",
-    "cta2": "View all services",
-    "stats": [ { "v": "3", "l": "Languages, one team" }, { "v": "100%", "l": "Buyer-side representation" }, { "v": "1", "l": "Single point of contact" } ],
-    "whyTitle": "Why work with us",
-    "why": [
-      { "t": "On your side", "d": "We act for the buyer and agree our fees with you in writing before we start." },
-      { "t": "Local personal shoppers", "d": "Hands-on professionals who visit, filter and shortlist so you only see what fits." },
-      { "t": "Remote-friendly", "d": "Video visits, digital documents and powers of attorney, so you can buy from abroad." }
-    ],
-    "servicesTitle": "Everything in one place",
-    "processTitle": "How it works",
-    "ctaTitle": "Let's find your place in Madrid",
-    "ctaText": "Tell us what you are looking for and we will reply with a clear plan. Lorem ipsum dolor sit amet."
-  },
-  "services": {
-    "eyebrow": "Services",
-    "title": "Full-service buyer representation",
-    "intro": "From the first brief to the keys in your hand and beyond.",
-    "items": [
-      { "t": "Property search", "d": "Off-market and listed properties filtered against your brief.", "points": ["Personal shopper visits", "Video walkthroughs", "Curated shortlist"] },
-      { "t": "Negotiation", "d": "We negotiate price and conditions on your behalf.", "points": ["Market comparables", "Offer strategy", "Reservation terms"] },
-      { "t": "Due diligence", "d": "Legal and technical checks coordinated with trusted professionals.", "points": ["Title and charges", "Community and costs", "Technical survey"] },
-      { "t": "NIE and tax set-up", "d": "Support with the paperwork non-residents need to buy.", "points": ["NIE guidance", "Tax representation", "Lorem ipsum dolor sit amet"] },
-      { "t": "Financing", "d": "Introductions to banks and brokers for non-resident mortgages.", "points": ["Document checklist", "Bank introductions", "Lorem ipsum dolor sit amet"] },
-      { "t": "Closing at the notary", "d": "Coordination of signing, in person or by power of attorney.", "points": ["Notary scheduling", "Translations", "Registry follow-up"] },
-      { "t": "Settling-in", "d": "Utilities, insurance, banking and local life.", "points": ["Utilities set-up", "Home insurance", "Lorem ipsum dolor sit amet"] },
-      { "t": "Renovation and interiors", "d": "Project coordination with vetted contractors and designers.", "points": ["Budgeting", "Contractor selection", "Lorem ipsum dolor sit amet"] },
-      { "t": "Investment and rentals", "d": "Yield analysis and rental management for investors.", "points": ["Yield analysis", "Property management", "Lorem ipsum dolor sit amet"] }
-    ]
-  },
-  "process": {
-    "eyebrow": "Process",
-    "title": "A clear path from brief to keys",
-    "intro": "Every step is explained and agreed with you in advance.",
-    "steps": [
-      { "t": "Discovery call", "d": "We define budget, areas, timing and priorities." },
-      { "t": "Engagement agreement", "d": "We sign a written mandate with transparent fees and identity checks." },
-      { "t": "Search and visits", "d": "Personal shoppers visit and report with photos, video and notes." },
-      { "t": "Offer and negotiation", "d": "We prepare the offer and negotiate terms." },
-      { "t": "Due diligence", "d": "Legal and technical review before you commit." },
-      { "t": "Closing", "d": "Notary signing and registration. Lorem ipsum dolor sit amet." },
-      { "t": "After-sale", "d": "Utilities, renovation and rental support." }
-    ]
-  },
-  "areas": {
-    "eyebrow": "Areas",
-    "title": "Madrid neighbourhoods we know best",
-    "intro": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-    "items": [
-      { "n": "Salamanca", "d": "Lorem ipsum dolor sit amet, consectetur adipiscing elit." },
-      { "n": "Chamberí", "d": "Lorem ipsum dolor sit amet, consectetur adipiscing elit." },
-      { "n": "Retiro", "d": "Lorem ipsum dolor sit amet, consectetur adipiscing elit." },
-      { "n": "Chamartín", "d": "Lorem ipsum dolor sit amet, consectetur adipiscing elit." },
-      { "n": "Centro", "d": "Lorem ipsum dolor sit amet, consectetur adipiscing elit." },
-      { "n": "Pozuelo de Alarcón", "d": "Lorem ipsum dolor sit amet, consectetur adipiscing elit." }
-    ]
-  },
-  "team": {
-    "eyebrow": "Team",
-    "title": "The people who work for you",
-    "intro": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-    "members": [
-      { "n": "Name Surname", "r": "Founder and advisor", "b": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.", "l": "ES · EN · RU" },
-      { "n": "Name Surname", "r": "Personal shopper", "b": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.", "l": "ES · EN" },
-      { "n": "Name Surname", "r": "Personal shopper", "b": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.", "l": "ES · RU" }
-    ]
-  },
-  "faq": {
-    "eyebrow": "FAQ",
-    "title": "Frequently asked questions",
-    "items": [
-      { "q": "Can foreigners buy property in Spain?", "a": "Yes. Non-residents can buy, and they need an NIE among other steps. We guide you through them." },
-      { "q": "Can I buy without travelling to Madrid?", "a": "In many cases yes, with video visits and a power of attorney. We coordinate it with your lawyer or ours." },
-      { "q": "How are your fees set?", "a": "Fees are agreed in writing before we start. Lorem ipsum dolor sit amet." },
-      { "q": "Do you work with sellers too?", "a": "Lorem ipsum dolor sit amet, consectetur adipiscing elit." },
-      { "q": "Which languages do you support?", "a": "Spanish, English and Russian." }
-    ]
-  },
-  "contact": {
-    "eyebrow": "Contact",
-    "title": "Tell us what you are looking for",
-    "intro": "We usually reply within one business day. Lorem ipsum dolor sit amet.",
-    "detailsTitle": "Details",
-    "address": "Madrid, Spain · Lorem ipsum 00",
-    "emailLine": "hello@example.com",
-    "phoneLine": "+34 000 000 000",
-    "hours": "Mon–Fri · 09:00–18:00 CET",
-    "form": { "name": "Full name", "email": "Email", "phone": "Phone (optional)", "budget": "Budget (optional)", "message": "Tell us about your project", "consent": "I accept the privacy policy and agree to be contacted.", "send": "Send request", "sending": "Sending…", "ok": "Thank you. We will be in touch shortly.", "error": "Something went wrong. Please check the data and try again." }
-  },
-  "legal": {
-    "placeholder": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-    "legal": { "title": "Legal notice", "body": "Company name, tax ID, registered address and registry details to be completed." },
-    "privacy": { "title": "Privacy policy", "body": "Data controller, purposes, legal basis, retention and rights to be completed with legal counsel." },
-    "cookies": { "title": "Cookie policy", "body": "Cookie list and consent management to be completed." }
+    "subtitle": "We help buyers from the United States, Mexico, Colombia, Switzerland and the Netherlands purchase property in Madrid, in English, Spanish and Russian.",
+    "marketsTitle": "We work with clients from",
+    "markets": ["United States", "Mexico", "Colombia", "Switzerland", "Netherlands"]
   }
 }

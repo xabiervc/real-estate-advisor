@@ -1,104 +1,10 @@
 {
-  "meta": { "title": "Asesor inmobiliario y personal shopper en Madrid", "description": "Representación independiente del comprador en Madrid para clientes internacionales. Búsqueda, negociación, coordinación legal e instalación, en español, inglés y ruso." },
-  "nav": { "services": "Servicios", "process": "Proceso", "areas": "Zonas", "team": "Equipo", "faq": "FAQ", "contact": "Contacto" },
-  "footer": { "tagline": "Representación independiente del comprador en Madrid.", "explore": "Explorar", "legalTitle": "Legal", "legal": "Aviso legal", "privacy": "Política de privacidad", "cookies": "Política de cookies", "rights": "© Real State Advisor. Lorem ipsum dolor sit amet." },
+  "meta": { "title": "Asesor inmobiliario y personal shopper en Madrid", "description": "Representación independiente del comprador en Madrid para clientes de Estados Unidos, México, Colombia, Suiza y Países Bajos. Búsqueda, negociación, coordinación legal e instalación, en español, inglés y ruso." },
   "home": {
     "eyebrow": "Madrid · Representación del comprador",
     "title": "Tu representante independiente en Madrid.",
-    "subtitle": "Buscamos, negociamos y protegemos tus intereses al comprar una propiedad en Madrid, en español, inglés y ruso.",
-    "cta": "Reservar consulta",
-    "cta2": "Ver todos los servicios",
-    "stats": [ { "v": "3", "l": "Idiomas, un solo equipo" }, { "v": "100%", "l": "Representación del comprador" }, { "v": "1", "l": "Un único interlocutor" } ],
-    "whyTitle": "Por qué trabajar con nosotros",
-    "why": [
-      { "t": "De tu lado", "d": "Actuamos por el comprador y pactamos nuestros honorarios por escrito antes de empezar." },
-      { "t": "Personal shoppers locales", "d": "Profesionales que visitan, filtran y preseleccionan para que solo veas lo que encaja." },
-      { "t": "Compra a distancia", "d": "Visitas por vídeo, documentos digitales y poderes notariales para comprar desde el extranjero." }
-    ],
-    "servicesTitle": "Todo en un solo lugar",
-    "processTitle": "Cómo funciona",
-    "ctaTitle": "Encontremos tu lugar en Madrid",
-    "ctaText": "Cuéntanos qué buscas y te responderemos con un plan claro. Lorem ipsum dolor sit amet."
-  },
-  "services": {
-    "eyebrow": "Servicios",
-    "title": "Representación integral del comprador",
-    "intro": "Desde el primer briefing hasta tener las llaves, y después.",
-    "items": [
-      { "t": "Búsqueda de inmuebles", "d": "Propiedades en mercado y fuera de mercado filtradas según tu briefing.", "points": ["Visitas del personal shopper", "Recorridos en vídeo", "Preselección cuidada"] },
-      { "t": "Negociación", "d": "Negociamos precio y condiciones en tu nombre.", "points": ["Comparables de mercado", "Estrategia de oferta", "Condiciones de reserva"] },
-      { "t": "Due diligence", "d": "Revisión legal y técnica coordinada con profesionales de confianza.", "points": ["Titularidad y cargas", "Comunidad y gastos", "Informe técnico"] },
-      { "t": "NIE y alta fiscal", "d": "Apoyo con los trámites que necesita un no residente para comprar.", "points": ["Guía para el NIE", "Representación fiscal", "Lorem ipsum dolor sit amet"] },
-      { "t": "Financiación", "d": "Presentación a bancos e intermediarios para hipotecas de no residentes.", "points": ["Lista de documentos", "Contacto con bancos", "Lorem ipsum dolor sit amet"] },
-      { "t": "Cierre en notaría", "d": "Coordinación de la firma, en persona o mediante poder.", "points": ["Cita en notaría", "Traducciones", "Seguimiento en el Registro"] },
-      { "t": "Instalación", "d": "Suministros, seguros, banca y vida local.", "points": ["Alta de suministros", "Seguro del hogar", "Lorem ipsum dolor sit amet"] },
-      { "t": "Reforma e interiorismo", "d": "Coordinación del proyecto con constructores y diseñadores de confianza.", "points": ["Presupuesto", "Selección de contratistas", "Lorem ipsum dolor sit amet"] },
-      { "t": "Inversión y alquiler", "d": "Análisis de rentabilidad y gestión del alquiler para inversores.", "points": ["Análisis de rentabilidad", "Gestión de la propiedad", "Lorem ipsum dolor sit amet"] }
-    ]
-  },
-  "process": {
-    "eyebrow": "Proceso",
-    "title": "Un camino claro del briefing a las llaves",
-    "intro": "Cada paso se explica y se acuerda contigo de antemano.",
-    "steps": [
-      { "t": "Llamada inicial", "d": "Definimos presupuesto, zonas, plazos y prioridades." },
-      { "t": "Hoja de encargo", "d": "Firmamos un encargo por escrito con honorarios transparentes e identificación del cliente." },
-      { "t": "Búsqueda y visitas", "d": "Los personal shoppers visitan y te informan con fotos, vídeo y notas." },
-      { "t": "Oferta y negociación", "d": "Preparamos la oferta y negociamos las condiciones." },
-      { "t": "Due diligence", "d": "Revisión legal y técnica antes de comprometerte." },
-      { "t": "Cierre", "d": "Firma en notaría e inscripción. Lorem ipsum dolor sit amet." },
-      { "t": "Postventa", "d": "Suministros, reforma y apoyo con el alquiler." }
-    ]
-  },
-  "areas": {
-    "eyebrow": "Zonas",
-    "title": "Los barrios de Madrid que mejor conocemos",
-    "intro": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-    "items": [
-      { "n": "Salamanca", "d": "Lorem ipsum dolor sit amet, consectetur adipiscing elit." },
-      { "n": "Chamberí", "d": "Lorem ipsum dolor sit amet, consectetur adipiscing elit." },
-      { "n": "Retiro", "d": "Lorem ipsum dolor sit amet, consectetur adipiscing elit." },
-      { "n": "Chamartín", "d": "Lorem ipsum dolor sit amet, consectetur adipiscing elit." },
-      { "n": "Centro", "d": "Lorem ipsum dolor sit amet, consectetur adipiscing elit." },
-      { "n": "Pozuelo de Alarcón", "d": "Lorem ipsum dolor sit amet, consectetur adipiscing elit." }
-    ]
-  },
-  "team": {
-    "eyebrow": "Equipo",
-    "title": "Las personas que trabajan para ti",
-    "intro": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-    "members": [
-      { "n": "Nombre Apellido", "r": "Fundadora y asesora", "b": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.", "l": "ES · EN · RU" },
-      { "n": "Nombre Apellido", "r": "Personal shopper", "b": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.", "l": "ES · EN" },
-      { "n": "Nombre Apellido", "r": "Personal shopper", "b": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.", "l": "ES · RU" }
-    ]
-  },
-  "faq": {
-    "eyebrow": "FAQ",
-    "title": "Preguntas frecuentes",
-    "items": [
-      { "q": "¿Pueden comprar los extranjeros en España?", "a": "Sí. Los no residentes pueden comprar y necesitan, entre otros trámites, un NIE. Te guiamos en todo el proceso." },
-      { "q": "¿Puedo comprar sin viajar a Madrid?", "a": "En muchos casos sí, con visitas por vídeo y un poder notarial. Lo coordinamos con tu abogado o el nuestro." },
-      { "q": "¿Cómo se fijan vuestros honorarios?", "a": "Se pactan por escrito antes de empezar. Lorem ipsum dolor sit amet." },
-      { "q": "¿Trabajáis también con vendedores?", "a": "Lorem ipsum dolor sit amet, consectetur adipiscing elit." },
-      { "q": "¿Qué idiomas atendéis?", "a": "Español, inglés y ruso." }
-    ]
-  },
-  "contact": {
-    "eyebrow": "Contacto",
-    "title": "Cuéntanos qué estás buscando",
-    "intro": "Solemos responder en un día laborable. Lorem ipsum dolor sit amet.",
-    "detailsTitle": "Datos",
-    "address": "Madrid, España · Lorem ipsum 00",
-    "emailLine": "hello@example.com",
-    "phoneLine": "+34 000 000 000",
-    "hours": "Lun–Vie · 09:00–18:00 CET",
-    "form": { "name": "Nombre completo", "email": "Correo electrónico", "phone": "Teléfono (opcional)", "budget": "Presupuesto (opcional)", "message": "Cuéntanos tu proyecto", "consent": "Acepto la política de privacidad y que se pongan en contacto conmigo.", "send": "Enviar solicitud", "sending": "Enviando…", "ok": "Gracias. Te contactaremos en breve.", "error": "Algo ha fallado. Revisa los datos e inténtalo de nuevo." }
-  },
-  "legal": {
-    "placeholder": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-    "legal": { "title": "Aviso legal", "body": "Razón social, NIF, domicilio y datos registrales pendientes de completar." },
-    "privacy": { "title": "Política de privacidad", "body": "Responsable, finalidades, base jurídica, conservación y derechos, pendientes de completar con la abogada." },
-    "cookies": { "title": "Política de cookies", "body": "Listado de cookies y gestión del consentimiento pendientes de completar." }
+    "subtitle": "Ayudamos a compradores de Estados Unidos, México, Colombia, Suiza y Países Bajos a comprar propiedad en Madrid, en español, inglés y ruso.",
+    "marketsTitle": "Trabajamos con clientes de",
+    "markets": ["Estados Unidos", "México", "Colombia", "Suiza", "Países Bajos"]
   }
 }
