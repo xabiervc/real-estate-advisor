@@ -1,6 +1,21 @@
 import { NextRequest, NextResponse } from 'next/server';
+import { contactSchema } from '../../../lib/validation';
 
 const ALLOWED_ORIGINS = (process.env.ALLOWED_ORIGINS ?? '').split(',').filter(Boolean);
+const hits = new Map<string, { count: number; reset: number }>();
+const WINDOW_MS = 10 * 60 * 1000;
+const MAX_HITS = 5;
+
+function limited(ip: string) {
+  const now = Date.now();
+  const entry = hits.get(ip);
+  if (!entry || entry.reset < now) {
+    hits.set(ip, { count: 1, reset: now + WINDOW_MS });
+    return false;
+  }
+  entry.count += 1;
+  return entry.count > MAX_HITS;
+}
 
 export async function POST(req: NextRequest) {
   const origin = req.headers.get('origin');
@@ -8,23 +23,14 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: 'Invalid origin' }, { status: 403 });
   }
 
-  const body = await req.json().catch(() => null);
-  if (!body || typeof body !== 'object') {
-    return NextResponse.json({ error: 'Invalid payload' }, { status: 400 });
-  }
+  const ip = req.headers.get('x-forwarded-for')?.split(',')[0]?.trim() ?? 'unknown';
+  if (limited(ip)) return NextResponse.json({ error: 'Too many requests' }, { status: 429 });
 
-  if (body.honeypot) {
-    return NextResponse.json({ ok: true });
-  }
+  const raw = await req.json().catch(() => null);
+  const parsed = contactSchema.safeParse(raw);
+  if (!parsed.success) return NextResponse.json({ error: 'Validation failed' }, { status: 422 });
+  if (parsed.data.honeypot) return NextResponse.json({ ok: true });
 
-  const name = String(body.name ?? '').slice(0, 120);
-  const email = String(body.email ?? '').slice(0, 200);
-  const message = String(body.message ?? '').slice(0, 2000);
-
-  if (!name || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email) || !message) {
-    return NextResponse.json({ error: 'Validation failed' }, { status: 422 });
-  }
-
-  // TODO: send via Resend/Postmark and store lead in CRM.
+  // TODO: verify Turnstile token, send email (Resend/Postmark) and store lead in CRM.
   return NextResponse.json({ ok: true });
 }
