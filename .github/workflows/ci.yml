@@ -18,4 +18,5 @@ jobs:
           node-version: 22
       - run: npm install --no-audit --no-fund
       - run: npm run typecheck
+      - run: npm run check:i18n
       - run: npm run build
