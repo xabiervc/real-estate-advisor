@@ -15,6 +15,7 @@
     "cta": "Book a consultation",
     "cta2": "View all services",
     "stats": [ { "v": "3", "l": "Languages, one team" }, { "v": "100%", "l": "Buyer-side representation" }, { "v": "1", "l": "Single point of contact" } ],
+    "statsAriaLabel": "Key figures about our advisory service",
     "whyTitle": "Why work with us",
     "why": [
       { "t": "On your side", "d": "We act for the buyer and agree our fees with you in writing before we start." },

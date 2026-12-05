@@ -15,6 +15,7 @@
     "cta": "Reservar consulta",
     "cta2": "Ver todos los servicios",
     "stats": [ { "v": "3", "l": "Idiomas, un solo equipo" }, { "v": "100%", "l": "Representación del comprador" }, { "v": "1", "l": "Un único interlocutor" } ],
+    "statsAriaLabel": "Cifras clave sobre nuestro servicio de asesoría",
     "whyTitle": "Por qué trabajar con nosotros",
     "why": [
       { "t": "De tu lado", "d": "Actuamos por el comprador y pactamos nuestros honorarios por escrito antes de empezar." },
