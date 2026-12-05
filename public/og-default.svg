@@ -1,0 +1,117 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 1200 630"
+  width="1200"
+  height="630"
+  role="img"
+  aria-label="Real Estate Advisor — Madrid · Buyer representation"
+>
+  <title>Real Estate Advisor — Madrid · Buyer representation</title>
+  <!-- Ink background -->
+  <rect width="1200" height="630" fill="#1A1A1A" />
+  <!-- Top gold accent bar -->
+  <defs>
+    <linearGradient id="topGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C9A227" />
+      <stop offset="50%" stop-color="#E8C547" />
+      <stop offset="100%" stop-color="#C9A227" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="4" fill="url(#topGold)" />
+  <!-- Eyebrow label (uppercase for editorial style) -->
+  <text
+    x="80"
+    y="188"
+    font-family="Inter, system-ui, sans-serif"
+    font-size="16"
+    font-weight="400"
+    letter-spacing="0.12em"
+    fill="#C9A227"
+    opacity="0.85"
+  >
+    MADRID · BUYER REPRESENTATION
+  </text>
+  <!-- Main title — editorial serif (two lines) -->
+  <text
+    x="80"
+    y="290"
+    font-family="Cormorant Garamond, Georgia, serif"
+    font-size="72"
+    font-weight="500"
+    letter-spacing="-1.44"
+    fill="#F5F1EA"
+  >
+    <tspan x="80" dy="0">Buying in Madrid,</tspan>
+    <tspan x="80" dy="85">with someone on your side.</tspan>
+  </text>
+  <!-- Gold hairline rule -->
+  <line x1="80" y1="405" x2="180" y2="405" stroke="#C9A227" stroke-width="2" />
+  <!-- Subtitle (excerpt) -->
+  <text
+    x="80"
+    y="455"
+    font-family="Inter, system-ui, sans-serif"
+    font-size="24"
+    font-weight="300"
+    letter-spacing="0.24"
+    fill="#F5F1EA"
+    opacity="0.7"
+  >
+    Independent real estate advisory for international buyers
+  </text>
+  <!-- Wordmark bottom-left -->
+  <g transform="translate(80, 510)">
+    <!-- Gold geometric mark -->
+    <svg viewBox="0 0 32 32" width="36" height="36" fill="none">
+      <path
+        d="M9.5 25 L16 8.5 L22.5 25"
+        stroke="#C9A227"
+        stroke-width="2.8"
+        stroke-linecap="butt"
+        stroke-linejoin="miter"
+      />
+      <line
+        x1="12"
+        y1="18.5"
+        x2="20"
+        y2="18.5"
+        stroke="#C9A227"
+        stroke-width="2.4"
+        stroke-linecap="butt"
+      />
+      <line
+        x1="6"
+        y1="25.8"
+        x2="26"
+        y2="25.8"
+        stroke="#C9A227"
+        stroke-width="1.8"
+        stroke-linecap="butt"
+        opacity="0.75"
+      />
+    </svg>
+    <text
+      x="50"
+      y="30"
+      font-family="Cormorant Garamond, Georgia, serif"
+      font-size="28"
+      font-weight="500"
+      letter-spacing="-0.56"
+      fill="#F5F1EA"
+    >
+      Real Estate
+    </text>
+    <text
+      x="50"
+      y="30"
+      dx="240"
+      font-family="Inter, system-ui, sans-serif"
+      font-size="28"
+      font-weight="500"
+      letter-spacing="2.24"
+      fill="#C9A227"
+    >
+      ADVISOR
+    </text>
+  </g>
+</svg>

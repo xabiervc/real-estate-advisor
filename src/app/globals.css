@@ -5,34 +5,367 @@
 @layer base {
   html { scroll-behavior: smooth; }
   body {
-    font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-    background-color: #1A1A1A;
-    color: #F5F1EA;
+    @apply bg-surface text-text font-sans;
   }
   h1, h2, h3 {
-    font-family: 'Cormorant Garamond', ui-serif, Georgia, 'Times New Roman', serif;
+    @apply font-serif;
     letter-spacing: -0.02em;
+  }
+  ::selection {
+    background-color: #C9A227;
+    color: #1A1A1A;
+  }
+
+  /* ========================================================================
+     Global focus ring — single source of truth for all interactive elements
+     Replaces per-component focus-visible rings.
+     ======================================================================== */
+  :where(a, button, input, textarea, select, [tabindex]):focus-visible {
+    outline: 2px solid theme(colors.primary);
+    outline-offset: 2px;
+    border-radius: 2px;
   }
 }
 
 @layer components {
+  /* Card — editorial content container with subtle elevation */
   .card {
-    @apply rounded-2xl border border-white/10 bg-white/[0.03] p-6 transition duration-500 hover:-translate-y-1 hover:border-gold/50 hover:bg-white/[0.06];
+    @apply rounded-xl border border-border bg-surface-muted/50 p-6
+           transition-shadow duration-normal ease-out
+           hover:shadow-elevation-2 hover:border-primary;
   }
+
+  /* Primary CTA — gold fill, ink text */
   .btn-gold {
-    @apply inline-block rounded-full bg-gold px-8 py-4 font-medium text-ink transition duration-300 hover:brightness-110 hover:scale-[1.02];
+    @apply inline-flex items-center justify-center rounded-full bg-primary px-8 py-4
+           font-medium text-surface transition-colors duration-fast ease-out
+           hover:bg-primary-hover hover:shadow-elevation-1;
   }
+
+  /* Secondary CTA — ghost with gold accent */
   .btn-ghost {
-    @apply inline-block rounded-full border border-white/20 px-8 py-4 font-medium text-cream transition duration-300 hover:border-gold hover:text-gold;
+    @apply inline-flex items-center justify-center rounded-full border border-border
+           px-8 py-4 font-medium text-text transition-colors duration-fast ease-out
+           hover:border-primary hover:text-primary;
   }
+
+  /* Form input — visible border, gold focus */
   .input {
-    @apply w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-cream outline-none transition placeholder:text-neutral-500 focus:border-gold;
+    @apply w-full rounded-lg border border-border bg-surface-hover/50 px-4 py-3
+           text-text placeholder:text-text-muted/50 transition-all duration-fast ease-out
+           focus:border-primary
+           disabled:cursor-not-allowed disabled:opacity-50;
   }
+
+  /* Hero glow — subtle tonal shift, not a spotlight */
   .hero-glow {
-    background: radial-gradient(60% 50% at 70% 0%, rgba(201,162,39,0.18), transparent 70%), radial-gradient(40% 40% at 0% 30%, rgba(120,100,60,0.10), transparent 70%);
+    background: radial-gradient(60% 50% at 70% 0%, rgba(201,162,39,0.12), transparent 70%),
+                radial-gradient(40% 40% at 0% 30%, rgba(120,100,60,0.08), transparent 70%);
   }
 }
 
+/* ==========================================================================
+   Editorial PageHero — pure typographic / geometric composition
+   No images, no faces. Gold accent deliberately rationed.
+   Mobile-first: base rules target small screens, then scale up.
+   ========================================================================== */
+
+@layer components {
+  .editorial-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    /* Editorial whitespace: generous vertical rhythm on every breakpoint. */
+    padding: 5.5rem 1.5rem 4rem;
+    background-color: #1A1A1A;
+    /* A single, very quiet warm wash. No radial "glow" blob — this is a
+       flat editorial field with one faint tonal shift, not a spotlight. */
+    background-image: linear-gradient(
+      180deg,
+      rgba(201, 162, 39, 0.05) 0%,
+      rgba(201, 162, 39, 0) 38%
+    );
+  }
+
+  /* Geometric accent: corner brackets. Pure CSS, zero imagery.
+     Two of them only — used as punctuation, not decoration. */
+  .editorial-hero__corner {
+    position: absolute;
+    z-index: 0;
+    width: 3.5rem;
+    height: 3.5rem;
+    border-color: rgba(201, 162, 39, 0.35);
+    border-style: solid;
+    border-width: 0;
+    pointer-events: none;
+  }
+  .editorial-hero__corner--top-left {
+    top: 1.5rem;
+    left: 1.5rem;
+    border-top-width: 1px;
+    border-left-width: 1px;
+  }
+  .editorial-hero__corner--bottom-right {
+    right: 1.5rem;
+    bottom: 1.5rem;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+  }
+
+  .editorial-hero__container {
+    position: relative;
+    z-index: 1;
+    margin-inline: auto;
+    max-width: 72rem;
+  }
+
+  /* Eyebrow: the single most restrained gold element. Small caps,
+     wide tracking, low-contrast gold so it reads as a quiet label. */
+  .editorial-hero__eyebrow {
+    @apply font-sans font-medium uppercase tracking-widest text-xs;
+    color: rgba(201, 162, 39, 0.78);
+    margin: 0;
+  }
+
+  /* Title: Cormorant Garamond. Scales with clamp() so RU (longest locale)
+     and ES (longest words) never overflow their measure. */
+  .editorial-hero__title {
+    @apply font-serif font-light leading-[1.02];
+    font-size: clamp(2.5rem, 8.5vw, 5.75rem);
+    letter-spacing: -0.02em;
+    color: #F5F1EA;
+    max-width: 18ch;
+    margin: 1.75rem 0 0;
+    text-wrap: balance;
+  }
+
+  /* Subtitle: comfortable measure (60ch) so long RU copy stays readable
+     rather than running the full column width. */
+  .editorial-hero__subtitle {
+    @apply font-sans leading-relaxed;
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    color: rgba(245, 241, 234, 0.68);
+    max-width: 46ch;
+    margin: 1.5rem 0 0;
+    text-wrap: pretty;
+  }
+
+  /* Divider: a single hairline rule. The one structural gold accent
+     that anchors the composition between statement and action. */
+  .editorial-hero__divider {
+    width: 4rem;
+    height: 1px;
+    background-color: rgba(201, 162, 39, 0.55);
+    margin-top: 2.5rem;
+  }
+
+  .editorial-hero__cta-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 2.25rem;
+  }
+
+  .editorial-hero__cta--primary,
+  .editorial-hero__cta--secondary {
+    font-size: 0.9375rem;
+    padding: 0.875rem 1.75rem;
+  }
+
+  /* Stats: editorial definition list. Hairline gold rule on the left of
+     each item, generous leading. Stacks on mobile, 3-up from tablet. */
+  .editorial-hero__stats {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+    margin: 4rem 0 0;
+    padding: 0;
+  }
+
+  .editorial-hero__stat {
+    border-left: 1px solid rgba(201, 162, 39, 0.35);
+    padding-left: 1rem;
+  }
+
+  .editorial-hero__stat-value {
+    @apply font-serif font-normal leading-none;
+    font-size: 2.25rem;
+    letter-spacing: -0.01em;
+    color: #F5F1EA;
+    margin: 0;
+  }
+
+  .editorial-hero__stat-label {
+    @apply font-sans leading-relaxed;
+    font-size: 0.8125rem;
+    line-height: 1.5;
+    color: rgba(245, 241, 234, 0.5);
+    margin: 0.625rem 0 0;
+  }
+}
+
+/* --- Tablet (>= 40rem / 640px) ------------------------------------------ */
+@media (min-width: 40rem) {
+  @layer components {
+    .editorial-hero {
+      padding: 7rem 2rem 5rem;
+    }
+    .editorial-hero__corner {
+      width: 5rem;
+      height: 5rem;
+    }
+    .editorial-hero__corner--top-left {
+      top: 2rem;
+      left: 2rem;
+    }
+    .editorial-hero__corner--bottom-right {
+      right: 2rem;
+      bottom: 2rem;
+    }
+    .editorial-hero__eyebrow {
+      font-size: 0.75rem;
+    }
+    .editorial-hero__subtitle {
+      font-size: 1.125rem;
+    }
+    .editorial-hero__stats {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 2rem;
+    }
+    .editorial-hero__stat-value {
+      font-size: 2.75rem;
+    }
+  }
+}
+
+/* --- Desktop (>= 64rem / 1024px) ---------------------------------------- */
+@media (min-width: 64rem) {
+  @layer components {
+    .editorial-hero {
+      padding: 9rem 3rem 7rem;
+    }
+    .editorial-hero__corner {
+      width: 6.5rem;
+      height: 6.5rem;
+    }
+    .editorial-hero__corner--top-left {
+      top: 2.75rem;
+      left: 2.75rem;
+    }
+    .editorial-hero__corner--bottom-right {
+      right: 2.75rem;
+      bottom: 2.75rem;
+    }
+    /* Wider title measure on desktop — the line breaks stay intentional. */
+    .editorial-hero__title {
+      max-width: 20ch;
+    }
+    .editorial-hero__divider {
+      width: 5.5rem;
+      margin-top: 3rem;
+    }
+    .editorial-hero__stats {
+      gap: 3rem;
+      margin-top: 5.5rem;
+    }
+    .editorial-hero__stat-value {
+      font-size: 3.25rem;
+    }
+  }
+}
+
+/* ==========================================================================
+   Loading skeleton — quiet hairline shimmer
+   A slow, low-contrast sweep rather than a spinner: the page reads as
+   "settling into place", never as "something heavy is arriving".
+   ========================================================================== */
+
+@layer components {
+  .skeleton-line {
+    background-color: rgba(168, 160, 152, 0.14);
+    background-image: linear-gradient(
+      90deg,
+      rgba(168, 160, 152, 0.10) 0%,
+      rgba(201, 162, 39, 0.16) 45%,
+      rgba(168, 160, 152, 0.10) 90%
+    );
+    background-size: 200% 100%;
+    animation: skeleton-shimmer 2.4s ease-in-out infinite;
+  }
+}
+
+@keyframes skeleton-shimmer {
+  0% { background-position: 150% 0; }
+  100% { background-position: -50% 0; }
+}
+
+/* --- Reduced motion ----------------------------------------------------- */
 @media (prefers-reduced-motion: reduce) {
-  * { transition: none !important; scroll-behavior: auto !important; }
+  .editorial-hero__corner,
+  .editorial-hero__divider,
+  .card,
+  .btn-gold,
+  .btn-ghost,
+  .input {
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+
+  /* Scroll reveal — nothing is ever hidden, so the transform is a no-op. */
+  .reveal,
+  .reveal * {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  /* Page transition — the route change resolves instantly, no fade. */
+  .page-transition {
+    opacity: 1 !important;
+    transition: none !important;
+  }
+
+  /* Loading skeleton — static hairline, no shimmer sweep. */
+  .skeleton-line {
+    animation: none !important;
+  }
+}
+
+/* Light mode overrides (accessibility secondary) */
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    --surface: #F5F1EA;
+    --surface-muted: #E8E2D9;
+    --surface-hover: #DDD6CC;
+    --border: #C9A227;
+    --border-muted: #D4B035;
+    --text: #1A1A1A;
+    --text-muted: #6B645A;
+    --text-inverse: #F5F1EA;
+    --primary: #8B701E;
+    --primary-hover: #735C19;
+    --primary-muted: #C9A227;
+    --error: #C0392B;
+    --success: #1E8A49;
+    --warning: #D4A017;
+  }
+}
+
+/* Explicit dark mode (brand default) */
+[data-theme="dark"] {
+  --surface: #1A1A1A;
+  --surface-muted: #242424;
+  --surface-hover: #2D2D2D;
+  --border: #3D3D3D;
+  --border-muted: #2D2D2D;
+  --text: #F5F1EA;
+  --text-muted: #A8A098;
+  --text-inverse: #1A1A1A;
+  --primary: #C9A227;
+  --primary-hover: #D4B035;
+  --primary-muted: #8B701E;
+  --error: #C0392B;
+  --success: #27AE60;
+  --warning: #F39C12;
 }

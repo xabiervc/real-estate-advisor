@@ -33,7 +33,7 @@ export default function ContactForm() {
       <input name="phone" maxLength={40} placeholder={t('phone')} className="input" autoComplete="tel" />
       <input name="budget" maxLength={40} placeholder={t('budget')} className="input" />
       <textarea name="message" required minLength={10} maxLength={2000} rows={5} placeholder={t('message')} className="input" />
-      <input name="honeypot" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
+      <input name="honeypot" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" data-testid="honeypot" />
       <label className="flex items-start gap-3 text-sm text-neutral-400">
         <input type="checkbox" name="consent" required className="mt-1" />
         <span>{t('consent')}</span>
