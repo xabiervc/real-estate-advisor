@@ -6,6 +6,7 @@ import { notFound } from 'next/navigation';
 import { locales } from '../../../next-intl.config';
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
+import PageTransition from '../../components/PageTransition';
 import '../globals.css';
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://example.com';
@@ -54,7 +55,13 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       canonical: `/${locale}`,
       languages: Object.fromEntries(locales.map((l) => [l, `/${l}`]))
     },
-    openGraph: { title: t('title'), description: t('description'), type: 'website', locale }
+    openGraph: {
+      title: t('title'),
+      description: t('description'),
+      type: 'website',
+      locale,
+      images: [`/${locale}/opengraph-image`],
+    }
   };
 }
 
@@ -83,7 +90,9 @@ export default async function LocaleLayout({
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
         <NextIntlClientProvider>
           <Header />
-          <main>{children}</main>
+          <PageTransition>
+            <main>{children}</main>
+          </PageTransition>
           <Footer />
         </NextIntlClientProvider>
       </body>

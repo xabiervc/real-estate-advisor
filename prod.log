@@ -1,0 +1,46 @@
+
+> real-estate-advisor@0.2.1 start
+> next start
+
+   ▲ Next.js 15.5.29
+   - Local:        http://localhost:3000
+   - Network:      http://100.83.219.79:3000
+
+ ✓ Starting...
+ ✓ Ready in 726ms
+ ⨯ [Error: Cannot find module './vendor-chunks/next-intl.js'
+Require stack:
+- C:\Users\User\AppData\Local\Temp\feat-visual-wt\.next\server\webpack-runtime.js
+- C:\Users\User\AppData\Local\Temp\feat-visual-wt\.next\server\pages\_document.js
+- C:\Users\User\AppData\Local\Temp\feat-visual-wt\node_modules\next\dist\server\require.js
+- C:\Users\User\AppData\Local\Temp\feat-visual-wt\node_modules\next\dist\server\next-server.js
+- C:\Users\User\AppData\Local\Temp\feat-visual-wt\node_modules\next\dist\server\next.js
+- C:\Users\User\AppData\Local\Temp\feat-visual-wt\node_modules\next\dist\server\lib\start-server.js
+- C:\Users\User\AppData\Local\Temp\feat-visual-wt\node_modules\next\dist\cli\next-start.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+ ⨯ [Error: Cannot find module './vendor-chunks/next-intl.js'
+Require stack:
+- C:\Users\User\AppData\Local\Temp\feat-visual-wt\.next\server\webpack-runtime.js
+- C:\Users\User\AppData\Local\Temp\feat-visual-wt\.next\server\pages\_document.js
+- C:\Users\User\AppData\Local\Temp\feat-visual-wt\node_modules\next\dist\server\require.js
+- C:\Users\User\AppData\Local\Temp\feat-visual-wt\node_modules\next\dist\server\next-server.js
+- C:\Users\User\AppData\Local\Temp\feat-visual-wt\node_modules\next\dist\server\next.js
+- C:\Users\User\AppData\Local\Temp\feat-visual-wt\node_modules\next\dist\server\lib\start-server.js
+- C:\Users\User\AppData\Local\Temp\feat-visual-wt\node_modules\next\dist\cli\next-start.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+ ⨯ [Error: Cannot find module './897.js'
+Require stack:
+- C:\Users\User\AppData\Local\Temp\feat-visual-wt\.next\server\webpack-runtime.js
+- C:\Users\User\AppData\Local\Temp\feat-visual-wt\.next\server\pages\_document.js
+- C:\Users\User\AppData\Local\Temp\feat-visual-wt\node_modules\next\dist\server\require.js
+- C:\Users\User\AppData\Local\Temp\feat-visual-wt\node_modules\next\dist\server\next-server.js
+- C:\Users\User\AppData\Local\Temp\feat-visual-wt\node_modules\next\dist\server\next.js
+- C:\Users\User\AppData\Local\Temp\feat-visual-wt\node_modules\next\dist\server\lib\start-server.js
+- C:\Users\User\AppData\Local\Temp\feat-visual-wt\node_modules\next\dist\cli\next-start.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}

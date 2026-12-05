@@ -15,6 +15,16 @@
     background-color: #C9A227;
     color: #1A1A1A;
   }
+
+  /* ========================================================================
+     Global focus ring — single source of truth for all interactive elements
+     Replaces per-component focus-visible rings.
+     ======================================================================== */
+  :where(a, button, input, textarea, select, [tabindex]):focus-visible {
+    outline: 2px solid theme(colors.primary);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
 }
 
 @layer components {
@@ -29,23 +39,21 @@
   .btn-gold {
     @apply inline-flex items-center justify-center rounded-full bg-primary px-8 py-4
            font-medium text-surface transition-colors duration-fast ease-out
-           hover:bg-primary-hover hover:shadow-elevation-1
-           focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface;
+           hover:bg-primary-hover hover:shadow-elevation-1;
   }
 
   /* Secondary CTA — ghost with gold accent */
   .btn-ghost {
     @apply inline-flex items-center justify-center rounded-full border border-border
            px-8 py-4 font-medium text-text transition-colors duration-fast ease-out
-           hover:border-primary hover:text-primary
-           focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface;
+           hover:border-primary hover:text-primary;
   }
 
   /* Form input — visible border, gold focus */
   .input {
     @apply w-full rounded-lg border border-border bg-surface-hover/50 px-4 py-3
-           text-text placeholder:text-text-muted/50 outline-none transition-all duration-fast ease-out
-           focus:border-primary focus:shadow-[0_0_0_1px_theme(colors.primary)]
+           text-text placeholder:text-text-muted/50 transition-all duration-fast ease-out
+           focus:border-primary
            disabled:cursor-not-allowed disabled:opacity-50;
   }
 
@@ -267,6 +275,31 @@
   }
 }
 
+/* ==========================================================================
+   Loading skeleton — quiet hairline shimmer
+   A slow, low-contrast sweep rather than a spinner: the page reads as
+   "settling into place", never as "something heavy is arriving".
+   ========================================================================== */
+
+@layer components {
+  .skeleton-line {
+    background-color: rgba(168, 160, 152, 0.14);
+    background-image: linear-gradient(
+      90deg,
+      rgba(168, 160, 152, 0.10) 0%,
+      rgba(201, 162, 39, 0.16) 45%,
+      rgba(168, 160, 152, 0.10) 90%
+    );
+    background-size: 200% 100%;
+    animation: skeleton-shimmer 2.4s ease-in-out infinite;
+  }
+}
+
+@keyframes skeleton-shimmer {
+  0% { background-position: 150% 0; }
+  100% { background-position: -50% 0; }
+}
+
 /* --- Reduced motion ----------------------------------------------------- */
 @media (prefers-reduced-motion: reduce) {
   .editorial-hero__corner,
@@ -277,6 +310,25 @@
   .input {
     transition: none !important;
     scroll-behavior: auto !important;
+  }
+
+  /* Scroll reveal — nothing is ever hidden, so the transform is a no-op. */
+  .reveal,
+  .reveal * {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  /* Page transition — the route change resolves instantly, no fade. */
+  .page-transition {
+    opacity: 1 !important;
+    transition: none !important;
+  }
+
+  /* Loading skeleton — static hairline, no shimmer sweep. */
+  .skeleton-line {
+    animation: none !important;
   }
 }
 

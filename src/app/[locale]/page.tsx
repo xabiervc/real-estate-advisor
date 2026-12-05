@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { useLocale, useTranslations } from 'next-intl';
+import Reveal from '../../components/Reveal';
 
 type Item = { t: string; d: string };
 type Stat = { v: string; l: string };
@@ -42,7 +43,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-6xl px-6 py-20">
+      <Reveal as="section" className="mx-auto max-w-6xl px-6 py-20">
         <h2 className="text-3xl md:text-4xl">{t('whyTitle')}</h2>
         <div className="mt-10 grid gap-5 md:grid-cols-3">
           {why.map((x) => (
@@ -52,9 +53,9 @@ export default function HomePage() {
             </article>
           ))}
         </div>
-      </section>
+      </Reveal>
 
-      <section className="mx-auto max-w-6xl px-6 py-12">
+      <Reveal as="section" delay={80} className="mx-auto max-w-6xl px-6 py-12">
         <div className="flex items-end justify-between">
           <h2 className="text-3xl md:text-4xl">{t('servicesTitle')}</h2>
           <Link href={`/${locale}/services`} className="text-sm text-primary hover:text-primary-hover">
@@ -69,9 +70,9 @@ export default function HomePage() {
             </article>
           ))}
         </div>
-      </section>
+      </Reveal>
 
-      <section className="mx-auto max-w-6xl px-6 py-20">
+      <Reveal as="section" delay={160} className="mx-auto max-w-6xl px-6 py-20">
         <h2 className="text-3xl md:text-4xl">{t('processTitle')}</h2>
         <ol className="mt-10 grid gap-5 md:grid-cols-5">
           {steps.map((x, i) => (
@@ -81,15 +82,15 @@ export default function HomePage() {
             </li>
           ))}
         </ol>
-      </section>
+      </Reveal>
 
-      <section className="mx-auto max-w-4xl px-6 py-20 text-center">
+      <Reveal as="section" delay={240} className="mx-auto max-w-4xl px-6 py-20 text-center">
         <h2 className="text-4xl md:text-5xl">{t('ctaTitle')}</h2>
         <p className="mx-auto mt-5 max-w-xl text-text-muted">{t('ctaText')}</p>
         <Link href={`/${locale}/contact`} className="btn-gold mt-8 inline-block">
           {t('cta')}
         </Link>
-      </section>
+      </Reveal>
     </>
   );
 }

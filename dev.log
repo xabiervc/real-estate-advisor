@@ -1,0 +1,73 @@
+
+> real-estate-advisor@0.2.1 dev
+> next dev
+
+   ▲ Next.js 15.5.29
+   - Local:        http://localhost:3000
+   - Network:      http://100.83.219.79:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Parsing of C:\Users\User\AppData\Local\Temp\feat-visual-wt\node_modules\@eloqnt\messages\dist\format-DTerskjh.mjs for build dependencies failed at 'import(n(a).href)'.
+<w> Build dependencies behind this expression are ignored and might cause incorrect cache invalidation.
+ ○ Compiling /middleware ...
+ ✓ Compiled /middleware in 508ms (134 modules)
+ ○ Compiling /[locale]/design ...
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Parsing of C:\Users\User\AppData\Local\Temp\feat-visual-wt\node_modules\@eloqnt\messages\dist\format-DTerskjh.mjs for build dependencies failed at 'import(n(a).href)'.
+<w> Build dependencies behind this expression are ignored and might cause incorrect cache invalidation.
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Parsing of C:\Users\User\AppData\Local\Temp\feat-visual-wt\node_modules\@eloqnt\messages\dist\format-DTerskjh.mjs for build dependencies failed at 'import(n(a).href)'.
+<w> Build dependencies behind this expression are ignored and might cause incorrect cache invalidation.
+ ✓ Compiled /[locale]/design in 5.3s (780 modules)
+ GET /en/design 200 in 6827ms
+ ⨯ Error: Could not find the module "C:\Users\User\AppData\Local\Temp\feat-visual-wt\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '736699989'
+}
+ ⨯ Error: Could not find the module "C:\Users\User\AppData\Local\Temp\feat-visual-wt\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '736699989'
+}
+ ⨯ Error: Could not find the module "C:\Users\User\AppData\Local\Temp\feat-visual-wt\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '736699989'
+}
+ ⨯ Error: Could not find the module "C:\Users\User\AppData\Local\Temp\feat-visual-wt\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '736699989'
+}
+ ⨯ Error: Could not find the module "C:\Users\User\AppData\Local\Temp\feat-visual-wt\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '736699989'
+}
+ ⨯ Error: Could not find the module "C:\Users\User\AppData\Local\Temp\feat-visual-wt\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '736699989'
+}
+ ⨯ [TypeError: __webpack_modules__[moduleId] is not a function] {
+  digest: '2214931133'
+}
+ ⨯ Error: Could not find the module "C:\Users\User\AppData\Local\Temp\feat-visual-wt\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '736699989'
+}
+[TypeError: __webpack_modules__[moduleId] is not a function]
+ ⨯ [TypeError: __webpack_modules__[moduleId] is not a function]
+ ⨯ [TypeError: __webpack_modules__[moduleId] is not a function] {
+  page: '/en/design'
+}
+ ⨯ Error: Could not find the module "C:\Users\User\AppData\Local\Temp\feat-visual-wt\node_modules\next-intl\dist\esm\development\shared\NextIntlClientProvider.js#default" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '401689464'
+}
+ ⨯ Error: Could not find the module "C:\Users\User\AppData\Local\Temp\feat-visual-wt\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '2660527448'
+}
+ ⨯ Error: Could not find the module "C:\Users\User\AppData\Local\Temp\feat-visual-wt\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '2660527448'
+}
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 3.4s (1118 modules)
+ GET /en/design 500 in 6617ms
+[?25h

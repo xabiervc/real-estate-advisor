@@ -29,7 +29,15 @@ export default function Footer() {
           </ul>
         </div>
       </div>
-      <p className="border-t border-white/5 px-6 py-6 text-center text-xs text-neutral-500">{t('rights')}</p>
+      <p className="border-t border-white/5 px-6 py-6 text-center text-xs text-neutral-500 flex flex-col items-center gap-2 md:flex-row md:justify-center">
+        {t('rights')}
+        <Link
+          href={`/${locale}/design`}
+          className="text-xs text-neutral-500 hover:text-neutral-300 transition-colors"
+        >
+          {t('designSystem')}
+        </Link>
+      </p>
     </footer>
   );
 }

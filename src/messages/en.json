@@ -1,5 +1,8 @@
 {
-  "meta": { "title": "Real estate advisor & buyer representation in Madrid", "description": "Independent real estate advisory for international buyers in Madrid. Strategy, negotiation, due diligence, legal and tax coordination, financing and closing — in English, Spanish and Russian." },
+  "meta": {
+    "title": "Real estate advisor & buyer representation in Madrid",
+    "description": "Independent real estate advisory for international buyers in Madrid. Strategy, negotiation, due diligence, legal and tax coordination, financing and closing — in English, Spanish and Russian."
+  },
   "nav": {
     "services": "Services",
     "process": "Process",
@@ -14,13 +17,35 @@
     "subtitle": "Independent real estate advisory for international buyers: strategy, negotiation, due diligence, legal and tax coordination, financing and closing — in English, Spanish and Russian.",
     "cta": "Book a consultation",
     "cta2": "View all services",
-    "stats": [ { "v": "3", "l": "Languages, one team" }, { "v": "100%", "l": "Buyer-side representation" }, { "v": "1", "l": "Single point of contact" } ],
+    "stats": [
+      {
+        "v": "3",
+        "l": "Languages, one team"
+      },
+      {
+        "v": "100%",
+        "l": "Buyer-side representation"
+      },
+      {
+        "v": "1",
+        "l": "Single point of contact"
+      }
+    ],
     "statsAriaLabel": "Key figures about our advisory service",
     "whyTitle": "Why work with us",
     "why": [
-      { "t": "On your side", "d": "We act for the buyer and agree our fees with you in writing before we start." },
-      { "t": "Advisory-first", "d": "Strategy, negotiation, due diligence and legal coordination — not just finding listings." },
-      { "t": "Remote-friendly", "d": "Video visits, digital documents and powers of attorney, so you can buy from abroad." }
+      {
+        "t": "On your side",
+        "d": "We act for the buyer and agree our fees with you in writing before we start."
+      },
+      {
+        "t": "Advisory-first",
+        "d": "Strategy, negotiation, due diligence and legal coordination — not just finding listings."
+      },
+      {
+        "t": "Remote-friendly",
+        "d": "Video visits, digital documents and powers of attorney, so you can buy from abroad."
+      }
     ],
     "servicesTitle": "Advisory, end to end",
     "processTitle": "How it works",
@@ -32,15 +57,87 @@
     "title": "Full-service buyer representation",
     "intro": "From strategy to closing, and beyond.",
     "items": [
-      { "t": "Buy-side advisory", "d": "We define your strategy, budget and priorities before we search.", "points": ["Market briefing", "Budget and financing plan", "Risk assessment"] },
-      { "t": "Negotiation", "d": "We negotiate price and conditions on your behalf.", "points": ["Market comparables", "Offer strategy", "Reservation terms"] },
-      { "t": "Due diligence", "d": "Legal and technical checks coordinated with trusted professionals.", "points": ["Title and charges", "Community and costs", "Technical survey"] },
-      { "t": "NIE and tax set-up", "d": "Support with the paperwork non-residents need to buy.", "points": ["NIE guidance", "Tax representation", "[PENDING: NIE tax set-up detail]"] },
-      { "t": "Financing", "d": "Introductions to banks and brokers for non-resident mortgages.", "points": ["Document checklist", "Bank introductions", "[PENDING: financing detail]"] },
-      { "t": "Closing at the notary", "d": "Coordination of signing, in person or by power of attorney.", "points": ["Notary scheduling", "Translations", "Registry follow-up"] },
-      { "t": "Property search", "d": "Curated search and personal shopper visits, filtered to your brief.", "points": ["Personal shopper visits", "Video walkthroughs", "Curated shortlist"] },
-      { "t": "Settling-in", "d": "Utilities, insurance, banking and local life.", "points": ["Utilities set-up", "Home insurance", "[PENDING: settling-in detail]"] },
-      { "t": "Investment and rentals", "d": "Yield analysis and rental management for investors.", "points": ["Yield analysis", "Property management", "[PENDING: investment rentals detail]"] }
+      {
+        "t": "Buy-side advisory",
+        "d": "We define your strategy, budget and priorities before we search.",
+        "points": [
+          "Market briefing",
+          "Budget and financing plan",
+          "Risk assessment"
+        ]
+      },
+      {
+        "t": "Negotiation",
+        "d": "We negotiate price and conditions on your behalf.",
+        "points": [
+          "Market comparables",
+          "Offer strategy",
+          "Reservation terms"
+        ]
+      },
+      {
+        "t": "Due diligence",
+        "d": "Legal and technical checks coordinated with trusted professionals.",
+        "points": [
+          "Title and charges",
+          "Community and costs",
+          "Technical survey"
+        ]
+      },
+      {
+        "t": "NIE and tax set-up",
+        "d": "Support with the paperwork non-residents need to buy.",
+        "points": [
+          "NIE guidance",
+          "Tax representation",
+          "[PENDING: NIE tax set-up detail]"
+        ]
+      },
+      {
+        "t": "Financing",
+        "d": "Introductions to banks and brokers for non-resident mortgages.",
+        "points": [
+          "Document checklist",
+          "Bank introductions",
+          "[PENDING: financing detail]"
+        ]
+      },
+      {
+        "t": "Closing at the notary",
+        "d": "Coordination of signing, in person or by power of attorney.",
+        "points": [
+          "Notary scheduling",
+          "Translations",
+          "Registry follow-up"
+        ]
+      },
+      {
+        "t": "Property search",
+        "d": "Curated search and personal shopper visits, filtered to your brief.",
+        "points": [
+          "Personal shopper visits",
+          "Video walkthroughs",
+          "Curated shortlist"
+        ]
+      },
+      {
+        "t": "Settling-in",
+        "d": "Utilities, insurance, banking and local life.",
+        "points": [
+          "Utilities set-up",
+          "Home insurance",
+          "[PENDING: settling-in detail]"
+        ]
+      },
+      {
+        "t": "Investment and rentals",
+        "d": "Yield analysis and rental management for investors.",
+        "points": [
+          "Yield analysis",
+          "Property management",
+          "[PENDING: investment rentals detail]"
+        ]
+      }
     ]
   },
   "process": {
@@ -48,22 +145,58 @@
     "title": "A clear path from brief to keys",
     "intro": "Every step is explained and agreed with you in advance.",
     "steps": [
-      { "t": "Discovery call", "d": "We define budget, areas, timing and priorities." },
-      { "t": "Engagement agreement", "d": "We sign a written mandate with transparent fees and identity checks." },
-      { "t": "Strategy and search", "d": "We define the strategy and search with personal shopper support." },
-      { "t": "Offer and negotiation", "d": "We prepare the offer and negotiate terms." },
-      { "t": "Due diligence", "d": "Legal and technical review before you commit." },
-      { "t": "Closing", "d": "Notary signing and registration. [PENDING: closing detail]" },
-      { "t": "After-sale", "d": "Utilities, renovation and rental support." }
+      {
+        "t": "Discovery call",
+        "d": "We define budget, areas, timing and priorities."
+      },
+      {
+        "t": "Engagement agreement",
+        "d": "We sign a written mandate with transparent fees and identity checks."
+      },
+      {
+        "t": "Strategy and search",
+        "d": "We define the strategy and search with personal shopper support."
+      },
+      {
+        "t": "Offer and negotiation",
+        "d": "We prepare the offer and negotiate terms."
+      },
+      {
+        "t": "Due diligence",
+        "d": "Legal and technical review before you commit."
+      },
+      {
+        "t": "Closing",
+        "d": "Notary signing and registration. [PENDING: closing detail]"
+      },
+      {
+        "t": "After-sale",
+        "d": "Utilities, renovation and rental support."
+      }
     ]
   },
   "faq": {
     "items": [
-      { "q": "What does a real estate advisor do?", "a": "We represent the buyer: strategy, search, negotiation, due diligence, legal and tax coordination, financing and closing." },
-      { "q": "Are you independent from the seller?", "a": "Yes. We work for the buyer and agree our fees in writing before we start." },
-      { "q": "Can I buy without travelling to Madrid?", "a": "In many cases yes, with video visits and a power of attorney. We coordinate it with your lawyer or ours." },
-      { "q": "How are your fees set?", "a": "Fees are agreed in writing before we start. [PENDING: fee structure detail]" },
-      { "q": "Which languages do you support?", "a": "Spanish, English and Russian." }
+      {
+        "q": "What does a real estate advisor do?",
+        "a": "We represent the buyer: strategy, search, negotiation, due diligence, legal and tax coordination, financing and closing."
+      },
+      {
+        "q": "Are you independent from the seller?",
+        "a": "Yes. We work for the buyer and agree our fees in writing before we start."
+      },
+      {
+        "q": "Can I buy without travelling to Madrid?",
+        "a": "In many cases yes, with video visits and a power of attorney. We coordinate it with your lawyer or ours."
+      },
+      {
+        "q": "How are your fees set?",
+        "a": "Fees are agreed in writing before we start. [PENDING: fee structure detail]"
+      },
+      {
+        "q": "Which languages do you support?",
+        "a": "Spanish, English and Russian."
+      }
     ]
   },
   "areas": {
@@ -71,12 +204,30 @@
     "title": "Madrid neighbourhoods at a glance",
     "intro": "[PENDING: areas intro]",
     "items": [
-      { "n": "Salamanca", "d": "[PENDING: Salamanca description]" },
-      { "n": "Chamberí", "d": "[PENDING: Chamberí description]" },
-      { "n": "Retiro", "d": "[PENDING: Retiro description]" },
-      { "n": "Chamartín", "d": "[PENDING: Chamartín description]" },
-      { "n": "Centro", "d": "[PENDING: Centro description]" },
-      { "n": "Pozuelo de Alarcón", "d": "[PENDING: Pozuelo de Alarcón description]" }
+      {
+        "n": "Salamanca",
+        "d": "[PENDING: Salamanca description]"
+      },
+      {
+        "n": "Chamberí",
+        "d": "[PENDING: Chamberí description]"
+      },
+      {
+        "n": "Retiro",
+        "d": "[PENDING: Retiro description]"
+      },
+      {
+        "n": "Chamartín",
+        "d": "[PENDING: Chamartín description]"
+      },
+      {
+        "n": "Centro",
+        "d": "[PENDING: Centro description]"
+      },
+      {
+        "n": "Pozuelo de Alarcón",
+        "d": "[PENDING: Pozuelo de Alarcón description]"
+      }
     ]
   },
   "contact": {
@@ -106,9 +257,24 @@
     "title": "The people who work for you",
     "intro": "[PENDING: team intro]",
     "members": [
-      { "n": "[PENDING: founder name]", "r": "Founder and advisor", "b": "[PENDING: founder bio]", "l": "ES · EN · RU" },
-      { "n": "[PENDING: shopper name]", "r": "Personal shopper", "b": "[PENDING: shopper bio]", "l": "ES · EN" },
-      { "n": "[PENDING: shopper name]", "r": "Personal shopper", "b": "[PENDING: shopper bio]", "l": "ES · RU" }
+      {
+        "n": "[PENDING: founder name]",
+        "r": "Founder and advisor",
+        "b": "[PENDING: founder bio]",
+        "l": "ES · EN · RU"
+      },
+      {
+        "n": "[PENDING: shopper name]",
+        "r": "Personal shopper",
+        "b": "[PENDING: shopper bio]",
+        "l": "ES · EN"
+      },
+      {
+        "n": "[PENDING: shopper name]",
+        "r": "Personal shopper",
+        "b": "[PENDING: shopper bio]",
+        "l": "ES · RU"
+      }
     ]
   },
   "legal": {
@@ -133,6 +299,414 @@
     "legal": "Legal notice",
     "privacy": "Privacy policy",
     "cookies": "Cookie policy",
-    "rights": "© Real Estate Advisor. [PENDING: rights notice]"
+    "rights": "© Real Estate Advisor. [PENDING: rights notice]",
+    "designSystem": "Design system"
+  },
+  "brand": {
+    "name": "Real Estate Advisor",
+    "lead": "Real Estate",
+    "accent": "Advisor"
+  },
+  "loading": {
+    "label": "Loading"
+  },
+  "design": {
+    "meta": {
+      "title": "Design system",
+      "description": "Internal reference for the design tokens, type scale and components used across the site."
+    },
+    "title": "Design system",
+    "subtitle": "A live reference of the tokens, type scale, spacing rhythm and component classes that build this site.",
+    "eyebrow": "Internal reference",
+    "note": "This page is excluded from search engines and from the sitemap. It documents what exists today — it is not a specification of what is planned.",
+    "sections": {
+      "colors": {
+        "title": "Colour",
+        "description": "Every colour is defined once in tailwind.config.ts. The ratio shown is the WCAG 2.1 contrast ratio against the background the colour is designed to sit on, computed live from the hex values.",
+        "legend": {
+          "ratio": "Contrast ratio",
+          "against": "against",
+          "hex": "Hex",
+          "usage": "Usage",
+          "token": "Token"
+        },
+        "aaa": "AAA",
+        "aa": "AA",
+        "aaLarge": "AA large text",
+        "fail": "Below AA",
+        "tokens": [
+          {
+            "key": "surface",
+            "name": "Surface",
+            "usage": "Default page background"
+          },
+          {
+            "key": "surfaceMuted",
+            "name": "Surface muted",
+            "usage": "Card backgrounds and quiet panels"
+          },
+          {
+            "key": "surfaceHover",
+            "name": "Surface hover",
+            "usage": "Hover and active fills"
+          },
+          {
+            "key": "border",
+            "name": "Border",
+            "usage": "Default borders and dividers"
+          },
+          {
+            "key": "borderMuted",
+            "name": "Border muted",
+            "usage": "Low-emphasis borders"
+          },
+          {
+            "key": "text",
+            "name": "Text",
+            "usage": "Primary body copy and headings"
+          },
+          {
+            "key": "textMuted",
+            "name": "Text muted",
+            "usage": "Secondary copy, captions, metadata"
+          },
+          {
+            "key": "textInverse",
+            "name": "Text inverse",
+            "usage": "Copy set on the gold accent"
+          },
+          {
+            "key": "primary",
+            "name": "Primary",
+            "usage": "Gold accent, links, primary actions"
+          },
+          {
+            "key": "primaryHover",
+            "name": "Primary hover",
+            "usage": "Hover state for primary actions"
+          },
+          {
+            "key": "primaryMuted",
+            "name": "Primary muted",
+            "usage": "Restrained gold, inactive accents"
+          },
+          {
+            "key": "error",
+            "name": "Error",
+            "usage": "Validation errors and destructive actions"
+          },
+          {
+            "key": "success",
+            "name": "Success",
+            "usage": "Confirmations and positive feedback"
+          },
+          {
+            "key": "warning",
+            "name": "Warning",
+            "usage": "Cautions and outstanding items"
+          }
+        ]
+      },
+      "typography": {
+        "title": "Typography",
+        "description": "Two families: Cormorant Garamond for editorial display and Inter for interface copy. Both are loaded through next/font and include full Cyrillic coverage.",
+        "legend": {
+          "size": "Size",
+          "weight": "Weight",
+          "usage": "Usage",
+          "sample": "Sample"
+        },
+        "sampleText": "Advisory, without compromise",
+        "serif": {
+          "label": "Serif",
+          "name": "Cormorant Garamond",
+          "variable": "var(--font-cormorant)",
+          "note": "Display and editorial voice. Light weights at large sizes.",
+          "sizes": [
+            {
+              "key": "display",
+              "label": "Display",
+              "usage": "Hero titles"
+            },
+            {
+              "key": "h1",
+              "label": "Heading 1",
+              "usage": "Page titles"
+            },
+            {
+              "key": "h2",
+              "label": "Heading 2",
+              "usage": "Section titles"
+            },
+            {
+              "key": "h3",
+              "label": "Heading 3",
+              "usage": "Card and block titles"
+            },
+            {
+              "key": "bodyLg",
+              "label": "Body large",
+              "usage": "Lead paragraphs"
+            },
+            {
+              "key": "body",
+              "label": "Body",
+              "usage": "Running copy"
+            },
+            {
+              "key": "small",
+              "label": "Small",
+              "usage": "Captions and metadata"
+            }
+          ]
+        },
+        "sans": {
+          "label": "Sans",
+          "name": "Inter",
+          "variable": "var(--font-inter)",
+          "note": "Interface, body copy and multilingual text. Small sizes stay legible in Cyrillic.",
+          "sizes": [
+            {
+              "key": "display",
+              "label": "Display",
+              "usage": "Alternative hero title"
+            },
+            {
+              "key": "h1",
+              "label": "Heading 1",
+              "usage": "Page titles"
+            },
+            {
+              "key": "h2",
+              "label": "Heading 2",
+              "usage": "Section titles"
+            },
+            {
+              "key": "h3",
+              "label": "Heading 3",
+              "usage": "Block titles"
+            },
+            {
+              "key": "bodyLg",
+              "label": "Body large",
+              "usage": "Lead paragraphs"
+            },
+            {
+              "key": "body",
+              "label": "Body",
+              "usage": "Running copy and UI labels"
+            },
+            {
+              "key": "small",
+              "label": "Small",
+              "usage": "Captions and form hints"
+            },
+            {
+              "key": "micro",
+              "label": "Micro",
+              "usage": "Legal text and fine print"
+            }
+          ]
+        }
+      },
+      "spacing": {
+        "title": "Spacing",
+        "description": "A twelve-step scale on a 0.5rem base. The same tokens drive padding, margins and gaps so vertical rhythm stays consistent across pages.",
+        "legend": {
+          "token": "Token",
+          "size": "Size",
+          "usage": "Usage"
+        },
+        "steps": [
+          {
+            "key": "one",
+            "usage": "Tight gaps between related elements"
+          },
+          {
+            "key": "two",
+            "usage": "Small gaps inside a component"
+          },
+          {
+            "key": "three",
+            "usage": "Default gap and base padding unit"
+          },
+          {
+            "key": "four",
+            "usage": "Medium gaps and card padding"
+          },
+          {
+            "key": "five",
+            "usage": "Comfortable spacing between blocks"
+          },
+          {
+            "key": "six",
+            "usage": "Section padding"
+          },
+          {
+            "key": "seven",
+            "usage": "Wider section rhythm"
+          },
+          {
+            "key": "eight",
+            "usage": "Breath between major blocks"
+          },
+          {
+            "key": "nine",
+            "usage": "Page-level vertical separation"
+          },
+          {
+            "key": "ten",
+            "usage": "Hero vertical padding"
+          },
+          {
+            "key": "eleven",
+            "usage": "Large hero padding"
+          },
+          {
+            "key": "twelve",
+            "usage": "Maximum editorial whitespace"
+          }
+        ]
+      },
+      "radius": {
+        "title": "Border radius",
+        "description": "Six radii. Cards and buttons lean on the larger end; inputs sit in the middle.",
+        "legend": {
+          "token": "Token",
+          "size": "Size",
+          "usage": "Usage"
+        },
+        "tokens": [
+          {
+            "key": "sm",
+            "usage": "Tags and small controls"
+          },
+          {
+            "key": "md",
+            "usage": "Inputs and compact controls"
+          },
+          {
+            "key": "lg",
+            "usage": "Cards and dropdowns"
+          },
+          {
+            "key": "xl",
+            "usage": "Cards and feature panels"
+          },
+          {
+            "key": "twoXl",
+            "usage": "Large panels and modals"
+          },
+          {
+            "key": "full",
+            "usage": "Pills and fully rounded buttons"
+          }
+        ]
+      },
+      "elevation": {
+        "title": "Elevation",
+        "description": "Four shadow levels express depth. The dark editorial identity relies on tone first, so shadows stay quiet.",
+        "legend": {
+          "token": "Token",
+          "css": "CSS",
+          "usage": "Usage"
+        },
+        "tokens": [
+          {
+            "key": "elevation1",
+            "usage": "Subtle lift on hover"
+          },
+          {
+            "key": "elevation2",
+            "usage": "Raised cards and dropdowns"
+          },
+          {
+            "key": "elevation3",
+            "usage": "Modals and popovers"
+          },
+          {
+            "key": "elevation4",
+            "usage": "Full-screen overlays and drawers"
+          }
+        ]
+      },
+      "motion": {
+        "title": "Motion",
+        "description": "Three durations and three easings. Transitions are short by design: this site should feel settled, never animated.",
+        "legend": {
+          "token": "Token",
+          "duration": "Duration",
+          "easing": "Easing",
+          "usage": "Usage"
+        },
+        "reducedMotion": "When the operating system requests reduced motion, every transition and animation on the site is disabled. Nothing depends on motion to be understood.",
+        "durations": [
+          {
+            "key": "fast",
+            "usage": "Micro-interactions, colour and border changes"
+          },
+          {
+            "key": "normal",
+            "usage": "Standard transitions such as card hover"
+          },
+          {
+            "key": "slow",
+            "usage": "Entrances, exits and larger surfaces"
+          }
+        ],
+        "easings": [
+          {
+            "key": "easeInOut",
+            "usage": "Symmetric movement, used when both ends matter"
+          },
+          {
+            "key": "easeOut",
+            "usage": "Quick to start, settles gently — the default for exits"
+          },
+          {
+            "key": "easeIn",
+            "usage": "Slow to start, arrives decisively — used for entrances"
+          }
+        ]
+      },
+      "components": {
+        "title": "Components",
+        "description": "Live instances of the component classes defined in globals.css. Hover, focus and disabled states are rendered side by side so they can be compared without touching anything.",
+        "legend": {
+          "default": "Default",
+          "hover": "Hover",
+          "focus": "Focus",
+          "disabled": "Disabled",
+          "placeholder": "Placeholder",
+          "filled": "Filled"
+        },
+        "card": {
+          "title": "Card",
+          "className": ".card",
+          "description": "Editorial container. Lifts on hover and picks up the gold border.",
+          "sampleTitle": "Due diligence",
+          "sampleBody": "Legal and technical checks coordinated with trusted professionals."
+        },
+        "btnGold": {
+          "title": "Primary button",
+          "className": ".btn-gold",
+          "description": "Gold fill with ink text. One per view — the single strongest action.",
+          "label": "Book a consultation"
+        },
+        "btnGhost": {
+          "title": "Secondary button",
+          "className": ".btn-ghost",
+          "description": "Outline treatment. Pairs with the primary button when two actions compete.",
+          "label": "View all services"
+        },
+        "input": {
+          "title": "Form input",
+          "className": ".input",
+          "description": "Full-width field with a gold focus ring and a 50% disabled opacity.",
+          "label": "Full name",
+          "placeholder": "Tell us about your project"
+        }
+      }
+    }
   }
 }

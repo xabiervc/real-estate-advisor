@@ -27,6 +27,11 @@ const translations: Record<string, Record<string, string | string[] | object>> =
     cookies: 'Cookie policy',
     rights: '© Real Estate Advisor. All rights reserved.',
   },
+  brand: {
+    name: 'Real Estate Advisor',
+    lead: 'Real Estate',
+    accent: 'Advisor',
+  },
   home: {
     eyebrow: 'Madrid · Buyer representation',
     title: 'Buying in Madrid, with someone on your side.',
@@ -104,6 +109,9 @@ const translations: Record<string, Record<string, string | string[] | object>> =
     send: 'Send request',
     ok: 'Thank you. We will be in touch shortly.',
     error: 'Something went wrong. Please check the data and try again.',
+  },
+  loading: {
+    label: 'Loading',
   },
 };
 
