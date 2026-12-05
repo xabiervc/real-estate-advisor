@@ -1,5 +1,13 @@
 {
   "meta": { "title": "Asesor inmobiliario y representación del comprador en Madrid", "description": "Asesoría inmobiliaria independiente para compradores internacionales en Madrid. Estrategia, negociación, due diligence, coordinación legal y fiscal, financiación y cierre — en español, inglés y ruso." },
+  "nav": {
+    "services": "Servicios",
+    "process": "Proceso",
+    "areas": "Zonas",
+    "team": "Equipo",
+    "faq": "FAQ",
+    "contact": "Contacto"
+  },
   "home": {
     "eyebrow": "Madrid · Representación del comprador",
     "title": "Comprar en Madrid, con alguien de tu lado.",
@@ -16,7 +24,7 @@
     "servicesTitle": "Asesoría, de principio a fin",
     "processTitle": "Cómo funciona",
     "ctaTitle": "Protejamos tu compra en Madrid",
-    "ctaText": "Cuéntanos qué buscas y te responderemos con un plan claro. Lorem ipsum dolor sit amet."
+    "ctaText": "Cuéntanos qué buscas y te responderemos con un plan claro. [PENDING: contact cta text]"
   },
   "services": {
     "eyebrow": "Servicios",
@@ -26,12 +34,12 @@
       { "t": "Asesoría de compra", "d": "Definimos estrategia, presupuesto y prioridades antes de buscar.", "points": ["Briefing de mercado", "Plan de presupuesto y financiación", "Análisis de riesgos"] },
       { "t": "Negociación", "d": "Negociamos precio y condiciones en tu nombre.", "points": ["Comparables de mercado", "Estrategia de oferta", "Condiciones de reserva"] },
       { "t": "Due diligence", "d": "Revisión legal y técnica coordinada con profesionales de confianza.", "points": ["Titularidad y cargas", "Comunidad y gastos", "Informe técnico"] },
-      { "t": "NIE y alta fiscal", "d": "Apoyo con los trámites que necesita un no residente para comprar.", "points": ["Guía para el NIE", "Representación fiscal", "Lorem ipsum dolor sit amet"] },
-      { "t": "Financiación", "d": "Presentación a bancos e intermediarios para hipotecas de no residentes.", "points": ["Lista de documentos", "Contacto con bancos", "Lorem ipsum dolor sit amet"] },
+      { "t": "NIE y alta fiscal", "d": "Apoyo con los trámites que necesita un no residente para comprar.", "points": ["Guía para el NIE", "Representación fiscal", "[PENDING: NIE tax set-up detail]"] },
+      { "t": "Financiación", "d": "Presentación a bancos e intermediarios para hipotecas de no residentes.", "points": ["Lista de documentos", "Contacto con bancos", "[PENDING: financing detail]"] },
       { "t": "Cierre en notaría", "d": "Coordinación de la firma, en persona o mediante poder.", "points": ["Cita en notaría", "Traducciones", "Seguimiento en el Registro"] },
       { "t": "Búsqueda de inmuebles", "d": "Búsqueda curada y visitas de personal shopper, filtradas según tu briefing.", "points": ["Visitas del personal shopper", "Recorridos en vídeo", "Preselección cuidada"] },
-      { "t": "Instalación", "d": "Suministros, seguros, banca y vida local.", "points": ["Alta de suministros", "Seguro del hogar", "Lorem ipsum dolor sit amet"] },
-      { "t": "Inversión y alquiler", "d": "Análisis de rentabilidad y gestión del alquiler para inversores.", "points": ["Análisis de rentabilidad", "Gestión de la propiedad", "Lorem ipsum dolor sit amet"] }
+      { "t": "Instalación", "d": "Suministros, seguros, banca y vida local.", "points": ["Alta de suministros", "Seguro del hogar", "[PENDING: settling-in detail]"] },
+      { "t": "Inversión y alquiler", "d": "Análisis de rentabilidad y gestión del alquiler para inversores.", "points": ["Análisis de rentabilidad", "Gestión de la propiedad", "[PENDING: investment rentals detail]"] }
     ]
   },
   "process": {
@@ -44,7 +52,7 @@
       { "t": "Estrategia y búsqueda", "d": "Definimos la estrategia y buscamos con apoyo de personal shopper." },
       { "t": "Oferta y negociación", "d": "Preparamos la oferta y negociamos las condiciones." },
       { "t": "Due diligence", "d": "Revisión legal y técnica antes de comprometerte." },
-      { "t": "Cierre", "d": "Firma en notaría e inscripción. Lorem ipsum dolor sit amet." },
+      { "t": "Cierre", "d": "Firma en notaría e inscripción. [PENDING: closing detail]" },
       { "t": "Postventa", "d": "Suministros, reforma y apoyo con el alquiler." }
     ]
   },
@@ -53,8 +61,77 @@
       { "q": "¿Qué hace un asesor inmobiliario?", "a": "Representamos al comprador: estrategia, búsqueda, negociación, due diligence, coordinación legal y fiscal, financiación y cierre." },
       { "q": "¿Sois independientes del vendedor?", "a": "Sí. Trabajamos para el comprador y pactamos nuestros honorarios por escrito antes de empezar." },
       { "q": "¿Puedo comprar sin viajar a Madrid?", "a": "En muchos casos sí, con visitas por vídeo y un poder notarial. Lo coordinamos con tu abogado o el nuestro." },
-      { "q": "¿Cómo se fijan vuestros honorarios?", "a": "Se pactan por escrito antes de empezar. Lorem ipsum dolor sit amet." },
+      { "q": "¿Cómo se fijan vuestros honorarios?", "a": "Se pactan por escrito antes de empezar. [PENDING: fee structure detail]" },
       { "q": "¿Qué idiomas atendéis?", "a": "Español, inglés y ruso." }
     ]
+  },
+  "areas": {
+    "eyebrow": "Zonas",
+    "title": "Los barrios de Madrid que mejor conocemos",
+    "intro": "[PENDING: areas intro]",
+    "items": [
+      { "n": "Salamanca", "d": "[PENDING: Salamanca description]" },
+      { "n": "Chamberí", "d": "[PENDING: Chamberí description]" },
+      { "n": "Retiro", "d": "[PENDING: Retiro description]" },
+      { "n": "Chamartín", "d": "[PENDING: Chamartín description]" },
+      { "n": "Centro", "d": "[PENDING: Centro description]" },
+      { "n": "Pozuelo de Alarcón", "d": "[PENDING: Pozuelo de Alarcón description]" }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contacto",
+    "title": "Cuéntanos qué estás buscando",
+    "intro": "Solemos responder en un día laborable. [PENDING: contact intro detail]",
+    "detailsTitle": "Datos",
+    "address": "Madrid, España · [PENDING: street address]",
+    "emailLine": "hello@example.com",
+    "phoneLine": "[PENDING: phone number]",
+    "hours": "Lun–Vie · 09:00–18:00 CET",
+    "form": {
+      "name": "Nombre completo",
+      "email": "Correo electrónico",
+      "phone": "Teléfono (opcional)",
+      "budget": "Presupuesto (opcional)",
+      "message": "Cuéntanos tu proyecto",
+      "consent": "Acepto la política de privacidad y que se pongan en contacto conmigo.",
+      "sending": "Enviando…",
+      "send": "Enviar solicitud",
+      "ok": "Gracias. Te contactaremos en breve.",
+      "error": "Algo ha fallado. Revisa los datos e inténtalo de nuevo."
+    }
+  },
+  "team": {
+    "eyebrow": "Equipo",
+    "title": "Las personas que trabajan para ti",
+    "intro": "[PENDING: team intro]",
+    "members": [
+      { "n": "[PENDING: founder name]", "r": "Fundadora y asesora", "b": "[PENDING: founder bio]", "l": "ES · EN · RU" },
+      { "n": "[PENDING: shopper name]", "r": "Personal shopper", "b": "[PENDING: shopper bio]", "l": "ES · EN" },
+      { "n": "[PENDING: shopper name]", "r": "Personal shopper", "b": "[PENDING: shopper bio]", "l": "ES · RU" }
+    ]
+  },
+  "legal": {
+    "legal": {
+      "title": "Aviso legal",
+      "body": "Razón social, NIF, domicilio y datos registrales pendientes de completar."
+    },
+    "privacy": {
+      "title": "Política de privacidad",
+      "body": "Responsable, finalidades, base jurídica, conservación y derechos, pendientes de completar con la abogada."
+    },
+    "cookies": {
+      "title": "Política de cookies",
+      "body": "Listado de cookies y gestión del consentimiento pendientes de completar."
+    },
+    "placeholder": "[PENDING: legal page disclaimer]"
+  },
+  "footer": {
+    "tagline": "Representación independiente del comprador en Madrid.",
+    "explore": "Explorar",
+    "legalTitle": "Legal",
+    "legal": "Aviso legal",
+    "privacy": "Política de privacidad",
+    "cookies": "Política de cookies",
+    "rights": "© Real Estate Advisor. [PENDING: rights notice]"
   }
 }
